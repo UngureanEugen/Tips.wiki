@@ -1,4 +1,4 @@
-android {
+`android {
     ...
     applicationVariants.all { variant ->
         variant.outputs.each { output ->
@@ -15,3 +15,4 @@ android {
     }
 }
 Example apk name: com.example.app_freeDebug_1.0_1.apk
+`
